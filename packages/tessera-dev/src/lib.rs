@@ -1,4 +1,4 @@
-//! Developer loop: REPL, `why` derivations, LSP, typed-hole `fill` (spec §11).
+//! Developer loop: REPL, `why` derivations, LSP (spec §11); typed-hole `fill` deferred beyond v0.1.
 //!
 //! - Work package: K ([spec §13](../../../docs/spec/v0.1.md#13-swarm-work-packages-and-milestones))
 //! - Tier: 4 — may depend only on lower tiers ([crate map](../../../docs/architecture/crates.md))

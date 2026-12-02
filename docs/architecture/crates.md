@@ -31,7 +31,7 @@ One crate per work package (spec §13): **each agent owns one crate.** Dependenc
 | `tessera-store` | E | memory + SQLite stores, schema, checked migrations | Store trait | diag, ir, interp |
 | `tessera-wasm` | H | Wasm backend, web runtime | Wasm ABI | diag, ir, lower |
 | `tessera-opt` | I | fusion, e-graphs (`egg`), index selection | rewrite rule format | diag, ir, lower |
-| `tessera-dev` | K | REPL, `why`, LSP, `fill` | diagnostics JSON | diag, ir, interp, verify |
+| `tessera-dev` | K | REPL, `why`, LSP | diagnostics JSON | diag, ir, interp, verify |
 | `tessera-surface` | F | cli + http surfaces | Surface trait | diag, ir, interp, store |
 | `tessera` | — | the binary: argument parsing, dispatch | CLI contract (spec §11) | everything |
 
