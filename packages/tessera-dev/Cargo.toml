@@ -1,6 +1,6 @@
 [package]
 name = "tessera-dev"
-description = "Developer loop: REPL, `why` derivations, LSP, typed-hole `fill` (spec §11)."
+description = "Developer loop: REPL, `why` derivations, LSP (spec §13); typed-hole `fill` deferred beyond v0.1."
 version.workspace = true
 edition.workspace = true
 rust-version.workspace = true

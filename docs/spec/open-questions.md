@@ -4,9 +4,7 @@ Spec gaps found while scaffolding, `As of 2026-10-22`. Swarm rule (spec §13): *
 
 ## Decisions (spec §14 "Open choices")
 
-| ID | Question | Blocks |
-|---|---|---|
-| [D4](https://github.com/developerz-ai/tessera/issues/4) | Does `tessera fill` ship in v0.1? | WP K scope, CLI table |
+All §14 decisions are resolved in the spec: D1 (SQLite-only store, §7), D3 (decidable proof fragment, §10) and D4 (`fill` deferred, §11/§13/§14).
 
 ## Grammar and lexing (spec §2)
 
