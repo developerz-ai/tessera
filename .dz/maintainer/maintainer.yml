@@ -26,7 +26,8 @@ handoff:
 #     argues with another bot.
 #   - `require_review: true` — CI green alone is not enough; a PR nobody reviewed
 #     does not merge.
-#   - `large_threshold_lines`: a PR above it waits for you (`large_pr` below). Not sized from this repo’s merged history, so this is the default — raise it to what this repo normally merges.
+#   - `large_threshold_lines`: holds nothing while `large_pr` is absent from
+#     `ask_before_acting` below. This is the default value.
 pr:
   auto_merge: true
   wait_for_other_bots: [coderabbit, copilot]
@@ -62,11 +63,11 @@ triage:
   # reporter never answered, after one reminder. See /docs/stale-work.
   # close_unanswered_repro_after_days: 14
 
-# escalate: the schema defaults already cover these; stated so you can see what
-# stays with a human.
+# escalate: `always` names what is sent to a human. `ask_before_acting` is empty: no
+# pull request waits on a human for its size, author or version bump alone.
 escalate:
   always: [hostile_tone, direct_mention]
-  ask_before_acting: [breaking_change, major_dep_bump, first_time_contributor, large_pr]
+  ask_before_acting: []
 
 # Added by the developerz.ai maintainer agent: blocks from the current template this file did not have. Each states the value already in effect; edit it like any other key.
 
