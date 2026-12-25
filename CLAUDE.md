@@ -38,6 +38,10 @@ From spec §1. Every change is judged against these.
 
 Execute — no preamble, no restating the task; lead with the action or answer. Parallel tool calls when independent; read before speculating. Disagree when the user — or the spec — is wrong; state the correction. Terse: code, commands and paths stay exact; final summary 1–2 sentences.
 
+## Finding code: ulsp
+
+Ask the `ulsp` MCP server before a grep and read loop: `explore` for where something is and how it works, `relations` for who calls it. Before you change a symbol run `impact`, and fix the cause its callers share. Grep stays right for strings, comments and config.
+
 ## Commands
 
 Run from the repo root.
